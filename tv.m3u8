@@ -3,6 +3,8 @@
 https://cdn3.skygo.mn/live/disk1/Skymedia/DASH-FTA/Skymedia.mpd
 #EXTINF:-1 tvg-id="091" tvg-name="MNPlus" tvg-logo="https://www.goplus.mn/images/repository/886/886-LOGO-m.png" group-title="Монгол сувгууд",MNPlus
 https://cdn3.skygo.mn/live/disk1/MNplus91/DASH-FTA/MNplus91.mpd
+#EXTINF:-1 tvg-id="900" tvg-name="NMovies" tvg-logo="https://www.goplus.mn/images/repository/134/166134-LOGO-m.png" group-title="Монгол сувгууд",NMovies
+https://cdn4.skygo.mn/live/disk1/N_Movies/DASH-FTA/N_Movies.mpd
 #EXTINF:-1 tvg-id="971" tvg-name="CNBC Mongolia" tvg-logo="https://www.goplus.mn/images/repository/530/131530-LOGO-m.png" group-title="Монгол сувгууд",CNBC Mongolia
 https://cdn3.skygo.mn/live/disk1/CNBC/DASH-FTA/CNBC.mpd
 
@@ -110,7 +112,7 @@ https://cdn3.skygo.mn/live/disk1/BBC_earth/LTV-FOREIGN-DASH-FTA/BBC_earth.mpd
 #EXTINF:-1 tvg-id="031" tvg-name="BBC Livestyle" tvg-logo="https://www.goplus.mn/images/repository/868/868-LOGO-m.png" group-title="Gadaad", BBC Livestyle
 https://cdn3.skygo.mn/live/disk1/BBC_lifestyle/LTV-FOREIGN-DASH-FTA/BBC_lifestyle.mpd
 #EXTINF:-1 tvg-id="052" tvg-name="Discovery Asia" tvg-logo="https://www.goplus.mn/images/repository/872/872-LOGO-m.png" group-title="Gadaad", Discovery Asia
-https://cdn3.skygo.mn/live/disk1/Discovery_Asia/LTV-FOREIGN-DASH-FTA/Discovery_Asia.mpd
+https://cdn3.skygo.mn/live/disk1/SoutheastAsia/LTV-FOREIGN-DASH-FTA/SoutheastAsia.mpd
 
 #EXTINF:-1 tvg-id="023" tvg-name="Animal Planet" tvg-logo="https://www.goplus.mn/images/repository/745/56745-LOGO-m.png" group-title="Gadaad", Animal Planet
 https://cdn3.skygo.mn/live/disk1/AnimalPlanet/LTV-FOREIGN-DASH-FTA/AnimalPlanet.mpd
