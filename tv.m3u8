@@ -111,8 +111,7 @@ https://cdn3.skygo.mn/live/disk1/SoutheastAsia/LTV-FOREIGN-DASH-FTA/SoutheastAsi
 https://cdn3.skygo.mn/live/disk1/BBC_earth/LTV-FOREIGN-DASH-FTA/BBC_earth.mpd
 #EXTINF:-1 tvg-id="031" tvg-name="BBC Livestyle" tvg-logo="https://www.goplus.mn/images/repository/868/868-LOGO-m.png" group-title="Gadaad", BBC Livestyle
 https://cdn3.skygo.mn/live/disk1/BBC_lifestyle/LTV-FOREIGN-DASH-FTA/BBC_lifestyle.mpd
-#EXTINF:-1 tvg-id="052" tvg-name="Discovery Asia" tvg-logo="https://www.goplus.mn/images/repository/872/872-LOGO-m.png" group-title="Gadaad", Discovery Asia
-https://cdn3.skygo.mn/live/disk1/SoutheastAsia/LTV-FOREIGN-DASH-FTA/SoutheastAsia.mpd
+
 
 #EXTINF:-1 tvg-id="023" tvg-name="Animal Planet" tvg-logo="https://www.goplus.mn/images/repository/745/56745-LOGO-m.png" group-title="Gadaad", Animal Planet
 https://cdn3.skygo.mn/live/disk1/AnimalPlanet/LTV-FOREIGN-DASH-FTA/AnimalPlanet.mpd
@@ -155,7 +154,7 @@ https://cdn.skygo.mn/live/disk1/24KZ/LTV-FOREIGN-DASH-FTA/24KZ.mpd
 https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
 
 #EXTINF:-1 tvg-id="Al Jazeera" tvg-name="Al Jazeera" tvg-logo="https://m.media-amazon.com/images/I/31TqBcQUlcL.png" group-title="Gadaad",Al Jazeera
-https://live-hls-web-aje-gcp.thehlive.com/AJE/04.m3u8
+https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS News" tvg-name="CBS News" tvg-logo="https://vectorlogoseek.com/wp-content/uploads/2019/08/cbs-news-vector-logo.png" group-title="Gadaad",CBS News
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
 #EXTINF:-1 tvg-id="Fox News" tvg-name="Fox News" tvg-logo="https://shop.foxnews.com/cdn/shop/files/fox_news_logo-min_1920x.jpg" group-title="Gadaad",Fox News
@@ -168,7 +167,10 @@ https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playli
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 #EXTINF:-1 tvg-id="SKY news" tvg-name="SKY news" tvg-logo="https://mir-s3-cdn-cf.behance.net/user/276/10dc1e1681627.6157382cafd3b.png" group-title="Gadaad",SKY news
 https://amg00663-skynews-skynewsau-samsungau-r7n40.amagi.tv/playlist720p.m3u8
-
+#EXTINF:-1 tvg-id="arte" tvg-name="arte" tvg-logo="https://m.media-amazon.com/images/I/21Bi8Ld1cyL.png" group-title="Gadaad",arte
+https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="Kabel 1" tvg-name="Kabel 1" tvg-logo="https://img.tvspielfilm.de/logo/sender/K1.png" group-title="Gadaad",Kabel 1
+https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Pro 7" tvg-name="Pro 7" tvg-logo="https://i.postimg.cc/CxKLHbyS/prosieben.png" group-title="Gadaad",Pro 7
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Made in Hollywood" tvg-name="Made in Hollywood" tvg-logo="https://i.imgur.com/p16HNIM.png" group-title="Gadaad",Made in Hollywood
